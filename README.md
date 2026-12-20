@@ -21,6 +21,10 @@
 
 C++ · Python · Java · Kotlin · JavaScript · Git
 
+## Stats
+
+<p align="center"><img src="metrics.svg" alt="GitHub stats including private contributions: languages and contribution calendar"></p>
+
 ## Contact
 
 <img src="assets/mail.svg" width="16" height="16" alt="">&nbsp; [sw2146@g.skku.edu](mailto:sw2146@g.skku.edu)
